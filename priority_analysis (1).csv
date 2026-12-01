@@ -1,0 +1,4 @@
+priority,avg_days,median_days,min_days,max_days,count
+High,5.39,5.0,1,15,61
+Medium,9.03,7.0,2,32,120
+Low,11.08,9.5,2,42,40
